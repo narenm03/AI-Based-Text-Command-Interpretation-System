@@ -102,6 +102,16 @@ People with hearing impairments often face challenges in understanding audio-bas
 ## 10. Web interface
 <img width="1899" height="966" alt="image" src="https://github.com/user-attachments/assets/bdb884f1-f7cf-433b-b641-99e8dfa7c60c" />
 
+## 📤 Output
+### 🔹 Command Interpretation Output
+
+<img width="1916" height="964" alt="image" src="https://github.com/user-attachments/assets/e201a486-4140-4018-af54-ebba88645c41" />
+
+- Accepts user input in **natural language text or voice**
+- Voice input is converted into text using browser-based speech recognition
+- The system analyzes the text and identifies the **user intent**
+- Each detected intent is mapped to a predefined system action
+
 ## 11. Viva / One-Line Description
 
 **“The AI-Based Text Command Interpretation System converts user-provided text or voice commands into meaningful system actions using Natural Language Processing (NLP) and automation techniques, providing clear visual feedback for enhanced human–computer interaction.”**
